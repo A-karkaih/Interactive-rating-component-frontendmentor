@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  --bg-col: hsl(216, 12%, 8%);
+  --card-col: hsl(213, 19%, 18%);
+  --bt-col: hsl(25, 97%, 53%);
+  --title-col: hsl(0, 100%, 100%);
+  --p-col: hsl(217, 12%, 63%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-col);
+  font-family: "Overpass", sans-serif;
+}
+
+.container {
+  width: 400px;
+  max-width: 90%;
+  margin: 0 auto;
+  margin-top: 100px;
+  background-color: var(--card-col);
+  border-radius: 20px;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.img-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #2b3039;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.title {
+  color: var(--title-col);
+  font-weight: 400;
+  margin-top: 10px;
+}
+p {
+  color: var(--p-col);
+  font-size: 15px;
+}
+.rating-container {
+  display: flex;
+  justify-content: space-between;
+}
+.rating-container .box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #2b3039;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--title-col);
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.rating-container .box:hover {
+  background-color: var(--bt-col);
+  color: black;
+}
+button {
+  width: 100%;
+  height: 30px;
+  font-size: 15px;
+  font-weight: 400;
+  background-color: var(--bt-col);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.4s ease-in-out;
+}
+
+button:hover {
+  background-color: var(--title-col);
+}
+.rating-container .box:active {
+  transform: scale(0.5);
+}
+
+/* Thanks card */
+.thanks-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  gap: 15px;
+}
+.user-rating {
+  background-color: #2b3039;
+  padding-inline: 15px;
+  padding-block: 6px;
+  font-size: 13px;
+  color: var(--bt-col);
+  border-radius: 20px;
+}
+.thanks-card > h2 {
+  color: var(--title-col);
+  font-weight: 400;
+  margin-top: 10px;
+}
+.thanks-card > p {
+  text-align: center;
+}
+
+/* selected button  */
+.selected {
+  background-color: hsl(0, 100%, 100%);
+  color: black;
+}
+
+@media screen and (max-width: 400px) {
+  .rating-container .box {
+    width: 50px;
+    height: 50px;
+  }
+}
